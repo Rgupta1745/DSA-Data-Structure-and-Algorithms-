@@ -95,6 +95,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | ------- |
 | [0001-two-sum](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0049-group-anagrams) |
@@ -207,6 +208,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0076-minimum-window-substring) |
@@ -309,6 +311,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0219-contains-duplicate-ii) |
