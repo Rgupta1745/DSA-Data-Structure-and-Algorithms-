@@ -147,6 +147,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0240-search-a-2d-matrix-ii](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0374-guess-number-higher-or-lower) |
 | [0528-random-pick-with-weight](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0528-random-pick-with-weight) |
 | [0704-binary-search](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0713-subarray-product-less-than-k) |
@@ -157,6 +158,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0374-guess-number-higher-or-lower) |
 | [1095-find-in-mountain-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1095-find-in-mountain-array) |
 ## Math
 |  |
