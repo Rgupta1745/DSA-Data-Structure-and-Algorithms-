@@ -125,6 +125,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0904-fruit-into-baskets](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0981-time-based-key-value-store](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0981-time-based-key-value-store) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0992-subarrays-with-k-different-integers) |
 | [1122-relative-sort-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1122-relative-sort-array) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1248-count-number-of-nice-subarrays) |
@@ -153,6 +154,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0704-binary-search](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0981-time-based-key-value-store](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0981-time-based-key-value-store) |
 | [1095-find-in-mountain-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1095-find-in-mountain-array) |
 | [1539-kth-missing-positive-number](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1539-kth-missing-positive-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -233,6 +235,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0680-valid-palindrome-ii](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0680-valid-palindrome-ii) |
 | [0796-rotate-string](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0796-rotate-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0981-time-based-key-value-store](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1143-longest-common-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -396,6 +399,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0705-design-hashset](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0706-design-hashmap) |
 | [0933-number-of-recent-calls](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0933-number-of-recent-calls) |
+| [0981-time-based-key-value-store](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0981-time-based-key-value-store) |
 ## Data Stream
 |  |
 | ------- |
