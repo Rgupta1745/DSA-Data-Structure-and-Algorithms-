@@ -61,6 +61,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0540-single-element-in-a-sorted-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0643-maximum-average-subarray-i) |
+| [0658-find-k-closest-elements](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0658-find-k-closest-elements) |
 | [0695-max-area-of-island](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0705-design-hashset) |
@@ -153,6 +154,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0374-guess-number-higher-or-lower](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0374-guess-number-higher-or-lower) |
 | [0528-random-pick-with-weight](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0528-random-pick-with-weight) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0540-single-element-in-a-sorted-array) |
+| [0658-find-k-closest-elements](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -200,6 +202,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0283-move-zeroes](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0567-permutation-in-string) |
+| [0658-find-k-closest-elements](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0881-boats-to-save-people) |
@@ -276,6 +279,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0268-missing-number](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0451-sort-characters-by-frequency) |
+| [0658-find-k-closest-elements](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0658-find-k-closest-elements) |
 | [0881-boats-to-save-people](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0912-sort-an-array) |
@@ -334,6 +338,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0424-longest-repeating-character-replacement](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0643-maximum-average-subarray-i) |
+| [0658-find-k-closest-elements](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0930-binary-subarrays-with-sum) |
@@ -475,6 +480,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0451-sort-characters-by-frequency) |
+| [0658-find-k-closest-elements](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0658-find-k-closest-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0912-sort-an-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
