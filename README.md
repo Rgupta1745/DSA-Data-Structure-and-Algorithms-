@@ -244,6 +244,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0796-rotate-string](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0796-rotate-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0981-time-based-key-value-store](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0981-time-based-key-value-store) |
+| [1108-defanging-an-ip-address](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1108-defanging-an-ip-address) |
 | [1143-longest-common-subsequence](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1143-longest-common-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
