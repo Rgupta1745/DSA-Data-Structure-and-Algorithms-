@@ -231,6 +231,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0179-largest-number) |
