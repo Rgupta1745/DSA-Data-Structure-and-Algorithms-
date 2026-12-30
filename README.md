@@ -91,6 +91,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [1480-running-sum-of-1d-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1539-kth-missing-positive-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1929-concatenation-of-array) |
@@ -249,6 +250,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | [0981-time-based-key-value-store](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0981-time-based-key-value-store) |
 | [1108-defanging-an-ip-address](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1108-defanging-an-ip-address) |
 | [1143-longest-common-subsequence](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1143-longest-common-subsequence) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1768-merge-strings-alternately](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
