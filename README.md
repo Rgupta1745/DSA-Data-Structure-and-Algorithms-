@@ -103,6 +103,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 | ------- |
 | [0001-two-sum](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0041-first-missing-positive) |
@@ -177,6 +178,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -230,6 +232,7 @@ A comprehensive collection of Data Structures and Algorithms solutions implement
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/Rgupta1745/DSA-Data-Structure-and-Algorithms-/tree/master/0038-count-and-say) |
